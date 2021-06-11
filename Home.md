@@ -3,7 +3,6 @@ Welcome to the cv wiki!
 
 <head>
   <meta charset="utf-8">
-  <title>🔥vinay'personal🔥</title>
 </head>
 
 <body>
@@ -109,4 +108,4 @@ Welcome to the cv wiki!
   <body>
 
 </html>
-![profile](https://scontent.fhyd1-3.fna.fbcdn.net/v/t1.6435-0/s526x395/163283965_2846182768987038_450821659959655440_n.jpg?_nc_cat=111&ccb=1-3&_nc_sid=174925&_nc_ohc=c17kJ02OKHkAX9Ay0x2&_nc_ht=scontent.fhyd1-3.fna&tp=7&oh=3e26450e90a5f7b0f21c3f0e32bf2009&oe=60C8AA17)[personal details](<html lang="en" dir="ltr">   <head>     <meta charset="utf-8">     <title>Contact details</title>   </head>   <body>     <h3>local address</h3>     <p>sri la nagar</p>     <p>9100268544</p>     <p>bandjhgru729@gmail.com</p>     <form class="" action="WEB.html" method="post">       <label>Name:</label>       <input type="text" value="" range=""/>       <label>Email:</label>       <input type="Email" name="" value="">       <label>Number:</label>       <input type="number" name="" value="">       <label>date:</label>       <input type="datetime" name="" value="">       <input type="month" name="" value="">       <label>Your message:</label>       <textarea name="your message" rows="10" cols="30"></textarea><br />       <p>Do you suggest any changes?</p><input type="checkbox" name="" value="">       <input type="submit"/>       </form>   </body> </html>)
+[personal details](<html lang="en" dir="ltr">   <head>     <meta charset="utf-8">     <title>Contact details</title>   </head>   <body>     <h3>local address</h3>     <p>sri la nagar</p>     <p>9100268544</p>     <p>bandjhgru729@gmail.com</p>     <form class="" action="WEB.html" method="post">       <label>Name:</label>       <input type="text" value="" range=""/>       <label>Email:</label>       <input type="Email" name="" value="">       <label>Number:</label>       <input type="number" name="" value="">       <label>date:</label>       <input type="datetime" name="" value="">       <input type="month" name="" value="">       <label>Your message:</label>       <textarea name="your message" rows="10" cols="30"></textarea><br />       <p>Do you suggest any changes?</p><input type="checkbox" name="" value="">       <input type="submit"/>       </form>   </body> </html>)
